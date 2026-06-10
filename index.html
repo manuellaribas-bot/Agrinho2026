@@ -1,0 +1,99 @@
+HTML (index.html)<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>EcoAgro Quiz</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header>
+ <h1> EcoAgro Quiz</h1>
+ <p>Agro Forte, Futuro Sustentável</p>
+ </header>
+
+ <nav>
+ <a href="#inicio">Início</a>
+ <a href="#sobre">Agricultura Sustentável</a>
+ <a href="#quiz">Quiz</a>
+ </nav>
+
+ <section id="inicio">
+ <h2>Importância do Agro</h2>
+ <p>
+ O agronegócio é responsável por grande parte dos alimentos consumidos
+ pela população. Além de movimentar a economia, o setor gera empregos
+ e contribui para o desenvolvimento do país.
+ </p>
+
+ <p>
+ Quando aliado a práticas sustentáveis, o agro consegue produzir mais
+ alimentos preservando os recursos naturais para as futuras gerações.
+ </p>
+ </section>
+
+ <section id="sobre">
+ <h2>O que é Agricultura Sustentável?</h2>
+
+ <p>
+ Agricultura sustentável é um conjunto de práticas que busca aumentar
+ a produção agrícola sem causar danos ao meio ambiente.
+ </p>
+
+ <ul>
+ <li> Uso consciente da água</li>
+ <li> Preservação das florestas</li>
+ <li> Redução de desperdícios</li>
+ <li> Conservação do solo</li>
+ <li> Tecnologias sustentáveis</li>
+ </ul>
+ </section>
+
+ <section id="quiz">
+ <h2>Quiz Sustentável</h2>
+
+ <div class="barra">
+ <div id="progresso"></div>
+ </div>
+
+ <div class="pergunta">
+ <p>1. Qual prática ajuda a preservar o meio ambiente?</p>
+
+ <button onclick="responder(this, true)">Uso consciente da água</button>
+
+ <button onclick="responder(this, false)">Desmatamento excessivo</button>
+
+ <button onclick="responder(this, false)">Queimadas ilegais</button>
+ </div>
+
+ <div class="pergunta">
+ <p>2. O que é agricultura sustentável?</p>
+
+ <button onclick="responder(this, true)">
+ Produzir preservando recursos naturais
+ </button>
+
+ <button onclick="responder(this, false)">
+ Produzir sem preocupação ambiental
+ </button>
+
+ <button onclick="responder(this, false)">
+ Usar recursos sem limites
+ </button>
+ </div>
+
+ <div class="pergunta">
+ <p>3. Qual recurso deve ser utilizado com responsabilidade?</p>
+
+ <button onclick="responder(this, false)">Plástico</button>
+
+ <button onclick="responder(this, true)">Água</button>
+
+ <button onclick="responder(this, false)">Fumaça</button>
+ </div>
+
+ <button id="resultadoBtn" onclick="mostrarResultado()">
+ Ver Resultado
+ </button>
+ 

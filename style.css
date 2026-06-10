@@ -1,0 +1,101 @@
+{
+ margin:0;
+ padding:0
+ box-sizing:border-box;
+ font-family:Arial, sans-serif;
+
+
+body{
+ background:#f4fff4;
+ color:#333;
+}
+
+header{
+ background:#2e7d32;
+ color:white;
+ text-align:center;
+ padding:30px;
+}
+
+nav{
+ background:#1b5e20;
+ text-align:center;
+ padding:15px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:15px;
+ font-weight:bold;
+}
+
+section{
+ max-width:900px;
+ margin:auto;
+ padding:30px;
+}
+
+h2{
+ color:#2e7d32;
+ margin-bottom:15px;
+}
+
+ul{
+ margin-left:20px;
+}
+
+.pergunta{
+ background:white;
+ padding:20px;
+ margin:20px 0;
+ border-radius:10px;
+ box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+button{
+ display:block;
+ width:100%;
+ margin-top:10px;
+ padding:10px;
+ border:none;
+ background:#4caf50;
+ color:white;
+ border-radius:5px;
+ cursor:pointer;
+}
+
+button:hover{
+ background:#388e3c;
+}
+
+.barra{
+ width:100%;
+ height:25px;
+ background:#ddd;
+ border-radius:20px;
+ overflow:hidden;
+ margin-bottom:20px;
+}
+
+#progresso{
+ width:0%;
+ height:100%;
+ background:#4caf50;
+ transition:0.5s;
+}
+
+#resultado{
+ margin-top:20px;
+ font-size:22px;
+ text-align:center;
+ font-weight:bold;
+}
+
+footer{
+ background:#2e7d32;
+ color:white;
+ text-align:center;
+ padding:15px;
+ margin-top:30px;
+}
